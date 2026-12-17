@@ -6,7 +6,7 @@ At work I'm a senior engineer at PT Hexacode, mostly on Python, Go and Node.js b
 
 From 2019 to 2023 I was at PT Inalix, setting up the servers behind flight information screens at Indonesian airports and training the local IT teams to run them.
 
-[nurcholis.vercel.app](https://nurcholis.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nur-cholis-b0ab80237/)
+[nurcholis.vercel.app](https://nurcholis.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nur-cholis-b0ab80237/) · [Support my work on Saweria](https://saweria.co/ncholis)
 
 ## Projects
 
